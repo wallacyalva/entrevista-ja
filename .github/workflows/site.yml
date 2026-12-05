@@ -1,0 +1,44 @@
+name: Publicar site
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+
+      - run: npm ci
+
+      # no GitHub Pages o site fica em https://usuario.github.io/nome-do-repositorio/
+      - name: Ajustar o endereço do site
+        run: node -e "const fs=require('fs'); const a=JSON.parse(fs.readFileSync('app.json')); a.expo.experiments={baseUrl:'/${{ github.event.repository.name }}'}; fs.writeFileSync('app.json', JSON.stringify(a, null, 2))"
+
+      - run: npx expo export --platform web
+
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: dist
+
+      - id: deploy
+        uses: actions/deploy-pages@v5

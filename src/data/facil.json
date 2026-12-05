@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "pergunta": "Fale um pouco sobre você.",
+    "dicas": [
+      "Responda em até 1 minuto: estudos, interesses e uma qualidade.",
+      "Fale do que tem a ver com a vaga.",
+      "Termine dizendo o que quer aprender."
+    ],
+    "exemplo": "Tenho 16 anos e estou no 2º ano do ensino médio. Gosto de organizar as coisas e quero aprender a rotina de um escritório."
+  },
+  {
+    "id": 2,
+    "pergunta": "Por que você quer ser jovem aprendiz?",
+    "dicas": [
+      "Foque no aprendizado e na primeira experiência profissional.",
+      "Ajudar em casa é um motivo honesto, mas não o único.",
+      "Mostre que quer crescer com a empresa."
+    ],
+    "exemplo": "Quero minha primeira experiência de trabalho e aprender na prática. O programa junta curso e trabalho, e isso me ajuda a escolher minha carreira."
+  },
+  {
+    "id": 3,
+    "pergunta": "Como você ficou sabendo da vaga?",
+    "dicas": [
+      "Seja sincero: indicação, escola, internet ou redes sociais.",
+      "Aproveite para mostrar que pesquisou sobre a empresa."
+    ],
+    "exemplo": "Vi a divulgação nas redes sociais do programa. Depois entrei no site da empresa para entender o que vocês fazem."
+  },
+  {
+    "id": 4,
+    "pergunta": "O que você gosta de fazer no tempo livre?",
+    "dicas": [
+      "Cite atividades como esporte, leitura, voluntariado ou um curso.",
+      "Explique o que ela ensina, como disciplina ou trabalho em equipe.",
+      "Evite responder só \"ficar no celular\"."
+    ],
+    "exemplo": "Jogo vôlei no time da escola. Os treinos me ensinaram a cumprir horário e a trabalhar em equipe."
+  },
+  {
+    "id": 5,
+    "pergunta": "Qual é a sua disponibilidade de horário?",
+    "dicas": [
+      "Saiba de cor o horário da sua escola antes da entrevista.",
+      "Seja honesto: o contrato de aprendiz precisa respeitar os estudos."
+    ],
+    "exemplo": "Estudo de manhã, das 7h30 às 12h. Tenho as tardes livres de segunda a sexta."
+  }
+]

@@ -1,0 +1,51 @@
+[
+  {
+    "id": 11,
+    "pergunta": "Qual é o seu maior defeito?",
+    "dicas": [
+      "Escolha um defeito real, que não atrapalhe muito o trabalho.",
+      "Mostre o que você está fazendo para melhorar.",
+      "Evite clichês como \"sou perfeccionista demais\"."
+    ],
+    "exemplo": "Tenho vergonha de falar em público. Por isso, tenho me oferecido para apresentar os trabalhos da escola e já sinto mais segurança."
+  },
+  {
+    "id": 12,
+    "pergunta": "Você não tem experiência. Por que devemos contratar você?",
+    "dicas": [
+      "O programa existe justamente para dar a primeira experiência.",
+      "Troque a falta de experiência por vontade de aprender.",
+      "Use exemplos da escola ou de casa."
+    ],
+    "exemplo": "Ainda não trabalhei, mas cumpro o que assumo: cuido do meu irmão à tarde e mantenho boas notas. Aprendo rápido e pergunto quando não sei."
+  },
+  {
+    "id": 13,
+    "pergunta": "Conte sobre um problema que você resolveu.",
+    "dicas": [
+      "Siga a ordem: situação, o que você fez, resultado.",
+      "Pode ser um problema simples, desde que você tenha agido."
+    ],
+    "exemplo": "Um colega faltou no dia da apresentação e a parte dele ficou sem ninguém. Estudei o conteúdo na noite anterior, apresentei as duas partes e o grupo tirou nota boa."
+  },
+  {
+    "id": 14,
+    "pergunta": "Onde você se vê daqui a 5 anos?",
+    "dicas": [
+      "Fale de estudos e de crescimento profissional.",
+      "Ligue seus planos com a área administrativa.",
+      "Evite respostas como \"no seu lugar\" ou \"não sei\"."
+    ],
+    "exemplo": "Quero estar na faculdade de Administração e trabalhando na área, com mais responsabilidades do que hoje."
+  },
+  {
+    "id": 15,
+    "pergunta": "O que você faz quando não sabe fazer uma tarefa?",
+    "dicas": [
+      "Mostre que você pergunta, em vez de fingir que sabe.",
+      "Anote a explicação para não perguntar duas vezes.",
+      "Pesquisar por conta própria antes também conta pontos."
+    ],
+    "exemplo": "Primeiro tento entender com o que já sei. Se não der, pergunto ao responsável e anoto o passo a passo para a próxima vez."
+  }
+]

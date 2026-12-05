@@ -1,0 +1,50 @@
+[
+  {
+    "id": 6,
+    "pergunta": "Por que você quer trabalhar aqui?",
+    "dicas": [
+      "Pesquise a empresa antes: site, redes sociais e notícias.",
+      "Cite algo dela: um produto, um valor ou um projeto.",
+      "Ligue isso ao que quer aprender."
+    ],
+    "exemplo": "Vi que a empresa atende a cidade toda e investe na formação da equipe. Quero aprender atendimento e organização aqui."
+  },
+  {
+    "id": 7,
+    "pergunta": "Quais são as suas qualidades?",
+    "dicas": [
+      "Escolha 2 ou 3 qualidades úteis no escritório: organização, pontualidade, responsabilidade.",
+      "Dê um exemplo real para cada uma."
+    ],
+    "exemplo": "Sou uma pessoa organizada e pontual. Nunca entreguei trabalho atrasado na escola e ajudo a turma a montar o calendário de provas."
+  },
+  {
+    "id": 8,
+    "pergunta": "Conte sobre uma vez em que você trabalhou em equipe.",
+    "dicas": [
+      "Vale exemplo da escola, do esporte, da igreja ou de um projeto social.",
+      "Diga qual foi a sua parte, e não só o que o grupo fez.",
+      "Termine com o resultado."
+    ],
+    "exemplo": "Na feira de ciências, fiquei com a pesquisa e a apresentação. Combinamos prazos no grupo e ganhamos o segundo lugar."
+  },
+  {
+    "id": 9,
+    "pergunta": "O que você sabe sobre a área administrativa?",
+    "dicas": [
+      "Cite tarefas comuns: atendimento, arquivo, planilhas e e-mails.",
+      "Fale do que já aprendeu no curso.",
+      "Mostre vontade de aprender o que ainda não sabe."
+    ],
+    "exemplo": "É a área que mantém a empresa organizada: documentos, atendimento, planilhas e controle de informações. Já aprendi o básico de planilhas e quero praticar no dia a dia."
+  },
+  {
+    "id": 10,
+    "pergunta": "Como você organiza seus estudos e compromissos?",
+    "dicas": [
+      "Mostre um método simples: agenda, lista de tarefas ou alarmes no celular.",
+      "Dê um exemplo de quando isso funcionou."
+    ],
+    "exemplo": "Anoto provas e entregas numa agenda no celular e coloco alarmes. Assim consegui conciliar a escola com um curso de informática."
+  }
+]
